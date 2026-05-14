@@ -1,25 +1,33 @@
 # Insurance Risk Regression
 
 ## Overview
-This project builds a machine learning model to predict insurance charges based on personal attributes such as age, BMI, smoking status, and number of children.
+This project predicts insurance charges based on demographic and health-related factors using linear regression.
 
-It demonstrates a full regression workflow including exploratory data analysis and model training using linear regression.
+It demonstrates a full machine learning workflow from data exploration to model evaluation.
 
 ---
 
 ## Dataset
-The dataset contains demographic and medical cost information:
 - Age
 - Sex
 - BMI
 - Number of children
 - Smoking status
 - Region
-- Insurance charges (target variable)
+- Insurance charges (target)
 
 ---
 
-## Tools & Technologies
+## Methodology
+- Data loading and inspection
+- Exploratory data analysis
+- Feature selection (age-based simple regression)
+- Linear regression modeling
+- Prediction and visualization
+
+---
+
+## Tools
 - Python
 - Pandas
 - NumPy
@@ -28,17 +36,8 @@ The dataset contains demographic and medical cost information:
 
 ---
 
-## Methodology
-- Data loading and inspection
-- Feature selection (age used for simple regression in this model)
-- Data visualization (scatter plots)
-- Linear regression model training
-- Prediction and visualization of best-fit line
-
----
-
-## Results
-The model demonstrates a positive linear relationship between age and insurance charges.
+## Key Insight
+Insurance charges increase strongly with age, with smoking and BMI likely strong additional factors (future work).
 
 ---
 
